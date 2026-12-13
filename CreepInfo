@@ -1,0 +1,92 @@
+Summary of changes:
+
+All new creepjoiners can be turned off in the mod settings. Creepjoiners that already arrived are not affected.
+
+===NEW CREEPJOINERS===
+
+Old Soldier
+- Benefit is one of:
+    - Marksman Command: the marksman command ability, plus some gear (requires Ideology)
+    - Death Refusal
+    - Unnatural Healing
+
+Master Craftsman
+- Craftsmaster benefit:
+    - Construction and Crafting at 20
+    - Craftsmaster trait: +25% construction speed, construction success, repair success, smoothing, smelting and general labor speed
+
+Summer Child
+- With Biotech she arrives as a child (7 to 12) if child creepjoiners are allowed, otherwise as a teenager.
+- Benefit is Joybringer or Psychic Butcher.
+
+Exiled Noble (requires Royalty)
+- Benefit is one of:
+    - Psycaster: arrives at psylink level 3
+    - Occultist, Alchemist, Death Refusal, Psychic Butcher or Bioferrite Body
+
+Man of Blades (requires Royalty)
+- Benefit is one of:
+    - Berserk Trance (requires Ideology)
+    - Persona Weapon: a persona monosword, plasma sword or zeus hammer with random weapon traits
+    - Unnatural Healing
+    - Psychic Butcher
+
+Fanged One (requires Biotech)
+- Always a sanguophage.
+- Benefit is Stolen Years or Perfect Human.
+
+The Chef
+- Gourmand benefit:
+    - Cooking at 20
+    - Master chef trait: +50% cooking speed, never causes food poisoning
+    - Twisted digestion: doesn't mind eating twisted meat, and has a 30% chance to slip twisted meat into the meals they cook
+
+===NEW BENEFITS AND DOWNSIDES===
+
+Bioferrite Body (benefit)
+- Bioferrite arm, leg and eye at 125% efficiency.
+- Psychic drive: +50% psychic sensitivity, +10% consciousness, 20% less pain, void focus meditation.
+
+Stolen Years (unique)
+- Steals 10 years from one person and gives them to another, or to the caster.
+- Nobody can be made younger than 18, and children can't be stolen from. Years that can't be given are lost.
+- Costs 20% hemogen. 15-day cooldown. Stealing from another faction's people costs goodwill.
+
+Twisted Digesion (unique)
+ - Cooking at 20
+ - Master chef trait: +50% cooking speed, never causes food poisoning
+ - Doesn't mind eating twisted meat, and has a 30% chance to slip twisted meat into the meals they cook
+
+Old Soldier (unique)
+- Adds the marksman command ability, plus some gear (requires Ideology)
+
+Master Craftsman (unique)
+- Construction and Crafting at 20
+- Craftsmaster trait: +25% construction speed, construction success, repair success, smoothing, smelting and general labor speed
+
+Psycaster: arrives at psylink level 3 (unique)
+
+Berserk Trance (requires Ideology, unique)
+
+Persona Weapon (requires Ideology)
+
+Violent Episodes (downside)
+- After 5 days, the creepjoiner goes berserk at random, about once a month.
+
+Cancerous Reservoir (downside)
+- Develops carcinomas at random, about every 45 days.
+- Can be cured with a healer mech serum or healer creep
+
+===CHANGES TO VANILLA CREEPJOINERS===
+
+- All vanilla creepjoiners can now be xenotypes that fit them (Biotech), including Starjacks with Odyssey and Vanilla Xenotypes Integrated if that mod is active.
+- Blind Healer arrives with a blindfold (Ideology).
+- Lone Genius arrives with a neurocalculator (Royalty).
+- Timeless One can arrive as a child (10 and up) with Biotech if child creepjoiners are allowed.
+- Fixed a vanilla bug in creepjoiners
+
+===OTHER FEATURES===
+
+Romance
+- Creepjoiners can romance regular colonists. Can be turned off in the settings.
+- If another mod already handles this, Integrated Creepjoiners steps aside.
